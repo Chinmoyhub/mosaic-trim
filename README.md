@@ -34,7 +34,7 @@ The game plays fully offline and your progress is saved on your phone. Internet 
 - Stars for solving with fewer hints
 - Background music and sound effects, with separate sound and music toggles
 - Me section with Settings (sound, music, vibration, theme), Help, About, Privacy, and Delete Data
-- In-game update popup: the game tells you when a newer version is ready, with a Check for Updates option in the Me section
+- In-game update popup: the game tells you when a newer version is ready, with a Check for Updates option in the Me section; if you tap Later, a banner on the home screen and a red dot on Me remind you until you update
 - True 3D Storage Crate: an open box with a visible inside, side face, and ground shadow
 - Smooth animations and a tile-assembling intro
 - Board, tiles, and Storage Crate fit on one phone screen — no scrolling while you play
@@ -102,8 +102,15 @@ The game plays fully offline and your progress is saved on your phone. Internet 
 - Internet is used only for the update check and opening the update download; gameplay stays fully offline, no account, no personal data sent
 - Progress and settings are kept when you update
 
+### v1.4 (Android) — Update check fixed
+- Fixed the update check failing with "Couldn't check right now" even when the phone had internet
+- The game now checks for updates in three ways, so one blocked path no longer stops the check
+- New update reminder: tapping Later on the update popup leaves a banner on the home screen and a red dot on the Me tab until you update
+- The repository now also carries a small version.json file that the game reads to know the latest version
+- Progress and settings are kept when you update
+
 ## About
 
 Created by **Chinmoy Deka**.
 
-This repository contains the game information and Android releases only. The source code is not published here.
+This repository contains the game information, a small version.json file used by the in-game update check, and Android releases only. The source code is not published here.
