@@ -134,6 +134,12 @@ The game plays fully offline and your progress is saved on your phone. Internet 
 - Internet is still used only for the update check; gameplay stays fully offline
 - Progress, stars, coins, theme, and settings are kept when you update
 
+### v1.8 (Android) — Update popup fix
+- Fixed the "New version available" popup, banner, and red reminder dot still showing after you had already updated
+- The game now clears old update reminders as soon as it opens on the new version
+- Saved progress, stars, coins, theme, and settings are kept safely when you update
+- Internet is still used only for the update check; gameplay stays fully offline
+
 ## About
 
 Created by **Chinmoy Deka**.
