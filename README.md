@@ -36,7 +36,7 @@ Play as Guest fully offline, with progress saved on your phone, or sign in with 
 - Cute chunky home page with level, stars, and coins at a glance
 - Coins for finishing levels, saved on your phone
 - 10 themes to choose from in Settings — pick the look you like and the whole game follows it
-- Me section with Guest and Google sign-in, Settings (sound, music, vibration, theme), Help, About, Privacy, and Delete Data
+- Me section with a profile page (photo, stars, cleared levels, coins, and day streak), Guest and Google sign-in, Settings (sound, music, vibration, theme), Help, About, Privacy, and Delete Data
 - Optional Google sign-in with cloud save: your level, stars, and coins follow your account; Guest play stays fully offline
 - In-game update popup: the game tells you when a newer version is ready, with a Check for Updates option in the Me section; if you tap Later, a banner on the home screen and a red dot on Me remind you until you update
 - True 3D Storage Crate: an open box with a visible inside, side face, and ground shadow
@@ -162,6 +162,11 @@ Play as Guest fully offline, with progress saved on your phone, or sign in with 
 ### v2.2 (Android) — Animated home crate
 - The 3D Storage Crate now sits on the home screen, gently bobbing with its lid opening and closing
 - Cleaner home screen
+
+### v2.3 (Android) — New profile page
+- The Me section is now a profile page with your photo, name, and email when you sign in with Google
+- Stats at a glance: stars, cleared levels, coins, and your day streak
+- Guest players get the same profile with their guest name and stats saved on the device
 
 ## About
 
