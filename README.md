@@ -10,7 +10,7 @@ Every board gives you more tiles than you need. Choose the right ones, rotate th
 
 Download the Android APK from the [latest release](https://github.com/Chinmoyhub/mosaic-trim/releases/latest).
 
-The game plays fully offline and your progress is saved on your phone. Internet is used only to check for updates: when a newer version is ready, the game shows an update popup, and tapping Update now opens the download in your browser.
+Play as Guest fully offline, with progress saved on your phone, or sign in with Google in the Me section to save your progress to your account. Internet is used for the update check and, only if you choose it, Google sign-in and cloud save. When a newer version is ready, the game shows an update popup, and tapping Update now opens the download in your browser.
 
 ## How to play
 
@@ -36,14 +36,15 @@ The game plays fully offline and your progress is saved on your phone. Internet 
 - Cute chunky home page with level, stars, and coins at a glance
 - Coins for finishing levels, saved on your phone
 - 10 themes to choose from in Settings — pick the look you like and the whole game follows it
-- Me section with Settings (sound, music, vibration, theme), Help, About, Privacy, and Delete Data
+- Me section with Guest and Google sign-in, Settings (sound, music, vibration, theme), Help, About, Privacy, and Delete Data
+- Optional Google sign-in with cloud save: your level, stars, and coins follow your account; Guest play stays fully offline
 - In-game update popup: the game tells you when a newer version is ready, with a Check for Updates option in the Me section; if you tap Later, a banner on the home screen and a red dot on Me remind you until you update
 - True 3D Storage Crate: an open box with a visible inside, side face, and ground shadow
 - Smooth animations and a tile-assembling intro
 - Layout fits your phone screen, and the page scrolls normally while you play — only trimming locks scrolling so the cut stays steady
 - Runs smoothly on Android 12 and above, including older phones
-- Plays fully offline, no account, progress saved on the device (internet is used only for the update check)
-- Small download size (about 3.1 MB)
+- Guest play is fully offline with progress saved on the device; Google sign-in is optional
+- Small download size (about 4.2 MB)
 
 ## Version history
 
@@ -139,6 +140,13 @@ The game plays fully offline and your progress is saved on your phone. Internet 
 - The game now clears old update reminders as soon as it opens on the new version
 - Saved progress, stars, coins, theme, and settings are kept safely when you update
 - Internet is still used only for the update check; gameplay stays fully offline
+
+### v1.9 (Android) — Guest and Google sign-in
+- New account card in the Me section: play as Guest, or sign in with Google
+- Guest play works fully offline, and you can set your guest name
+- Google sign-in saves your level, stars, coins, and theme to your account, so your progress can come back on another phone
+- Signing out returns you to Guest and keeps your progress on the device
+- Internet is used for the update check and, only if you sign in, Google sign-in and cloud save
 
 ## About
 
