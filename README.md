@@ -153,6 +153,12 @@ Play as Guest fully offline, with progress saved on your phone, or sign in with 
 - Only totals are counted — no names or email addresses are shared in the count
 - Guest play stays fully offline, and your progress, stars, coins, theme, and settings are kept when you update
 
+### v2.1 (Android) — Simpler home, easier start
+- Simpler home screen with one big Play button, so new players are not confused
+- The first levels are easier and teach the game step by step; boards get bigger and harder slowly
+- The Storage Crate is now a 3D box with a lid that opens when you put extra tiles in
+- Guest mode, Google sign-in, cloud save, themes, and coins all stay, tucked away in the Me section
+
 ## About
 
 Created by **Chinmoy Deka**.
