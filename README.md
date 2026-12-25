@@ -1,0 +1,87 @@
+# Mosaic Trim
+
+**Trim tiles. Fill the board. Crate the extras.**
+
+Mosaic Trim is a relaxing cut-and-fit tile puzzle game by **Chinmoy Deka**.
+
+Every board gives you more tiles than you need. Choose the right ones, rotate them to fit, and use your trim to cut a tile that almost fits. When the board is full, put every extra tile into the Storage Crate to finish the level. There is no timer and no pressure — just calm, satisfying puzzles that keep going.
+
+## Download
+
+Download the Android APK from the [latest release](https://github.com/Chinmoyhub/mosaic-trim/releases/latest).
+
+The game works fully offline. Your progress is saved on your phone.
+
+## How to play
+
+1. Drag tiles onto the board, or tap a tile and then tap a square.
+2. Rotate a tile with the Rotate button or a double-tap.
+3. Some tiles only fit after a trim. Tap Trim, choose a tile, and cut along a line.
+4. Made a wrong trim? Tap Undo — the tile joins back together.
+5. When the board is full, tap or drag every extra tile into the Storage Crate.
+6. Stuck? The Hint button shows the right tile, the right place, and the right trim line.
+
+## Features
+
+- Endless levels — the level number keeps counting up, there is no finish line
+- Extra decoy tiles on every board: picking the right tiles is the puzzle
+- Trim mechanic with animation and sound
+- Undo for placements and trims
+- Tile rotation
+- Storage Crate finish: clear the extras to win
+- Stone cells and symbol-matching tiles in later levels
+- Free unlimited hints
+- Stars for solving with fewer hints
+- Background music and sound effects, with a sound toggle
+- Smooth animations and a tile-assembling intro
+- Fully offline, no account, progress saved on the device
+- Small download size
+
+## Version history
+
+### v1 — First build
+- Original glass-mosaic theme with chunky tiles
+- 120 levels in 6 chapters, boards from 4x4 to 8x7
+- Drag-and-drop and tap-to-place controls
+- Trim a tile into two usable pieces
+- Stone cells and symbol-matching tiles
+- Hint, undo, restart, stars, and saved progress
+
+### v2 — Decoy tiles and the Storage Crate
+- Extra tiles on every level that do not belong on the board
+- New finish: after the board is full, every extra tile goes into the Storage Crate
+- Trim unlocks early, with a first-time warning
+- Smarter hints that show the exact place and the exact trim line
+- Chunky 3D-style tiles and a bigger, clearer board
+
+### v3 — Polish pass
+- Trim animation with a glowing cutter line, snap-apart pieces, sparkles, and its own sound
+- Storage Crate redesigned, with slower and gentler movement
+- Simpler, more professional screens
+- Smoother animation everywhere
+- Intro animation when the game opens: tiles assemble into the title
+
+### v4 — Level number, no total
+- The current level is shown on screen, like "Level 5"
+- The total number of levels is never shown
+- Levels keep generating endlessly — just keep playing
+
+### v5 — 3D crate, rotation, trim undo
+- Big chunky 3D Storage Crate with an open top and stored tiles peeking inside
+- Intro now plays on every game open
+- Smoother UI: screen transitions, dragging, and buttons
+- Wrong trim can be undone — no more restarting the whole board
+- Tile rotation with the Rotate button, double-tap, or R key
+- Hints automatically show the tile in the right orientation
+
+### v1.1 (Android) — Music and art
+- First Android release: signed APK, fully offline
+- Three original background music tracks
+- Original mosaic background art
+- App icon and Play Store bundle ready
+
+## About
+
+Created by **Chinmoy Deka**.
+
+This repository contains the game information and Android releases only. The source code is not published here.
