@@ -109,6 +109,13 @@ The game plays fully offline and your progress is saved on your phone. Internet 
 - The repository now also carries a small version.json file that the game reads to know the latest version
 - Progress and settings are kept when you update
 
+### v1.5 (Android) — Update check works on every phone
+- The update check now runs through the app itself instead of the in-game browser, so it works reliably even on phones where the old check kept failing with internet on
+- Check for Updates now clearly says when you are already on the latest version
+- Update popup, home banner, and red reminder dot from v1.4 stay as they are
+- Internet is still used only for the update check; gameplay stays fully offline
+- Progress and settings are kept when you update
+
 ## About
 
 Created by **Chinmoy Deka**.
