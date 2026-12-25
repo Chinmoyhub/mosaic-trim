@@ -30,7 +30,7 @@ Play as Guest fully offline, with progress saved on your phone, or sign in with 
 - Tile rotation
 - Storage Crate finish: clear the extras to win
 - Stone cells and symbol-matching tiles in later levels
-- Free unlimited hints
+- Free unlimited hints — in the first 5 levels the game shows a hint by itself when you get stuck, with no star penalty
 - Stars for solving with fewer hints
 - Background music and sound effects, with separate sound and music toggles
 - Cute chunky home page with level, stars, and coins at a glance
@@ -167,6 +167,10 @@ Play as Guest fully offline, with progress saved on your phone, or sign in with 
 - The Me section is now a profile page with your photo, name, and email when you sign in with Google
 - Stats at a glance: stars, cleared levels, coins, and your day streak
 - Guest players get the same profile with their guest name and stats saved on the device
+
+### v2.4 (Android) — Easier first levels, automatic hints
+- Levels 1 to 5 are now extra easy, so new players can learn calmly
+- In the first 5 levels the game shows a hint by itself when you get stuck or place a tile wrong — no button press needed and no star penalty
 
 ## About
 
