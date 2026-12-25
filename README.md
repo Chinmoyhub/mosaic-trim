@@ -159,6 +159,10 @@ Play as Guest fully offline, with progress saved on your phone, or sign in with 
 - The Storage Crate is now a 3D box with a lid that opens when you put extra tiles in
 - Guest mode, Google sign-in, cloud save, themes, and coins all stay, tucked away in the Me section
 
+### v2.2 (Android) — Animated home crate
+- The 3D Storage Crate now sits on the home screen, gently bobbing with its lid opening and closing
+- Cleaner home screen
+
 ## About
 
 Created by **Chinmoy Deka**.
