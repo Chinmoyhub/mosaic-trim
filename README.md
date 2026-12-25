@@ -33,6 +33,9 @@ The game plays fully offline and your progress is saved on your phone. Internet 
 - Free unlimited hints
 - Stars for solving with fewer hints
 - Background music and sound effects, with separate sound and music toggles
+- Cute chunky home page with level, stars, and coins at a glance
+- Coins for finishing levels, saved on your phone
+- 10 themes to choose from in Settings — pick the look you like and the whole game follows it
 - Me section with Settings (sound, music, vibration, theme), Help, About, Privacy, and Delete Data
 - In-game update popup: the game tells you when a newer version is ready, with a Check for Updates option in the Me section; if you tap Later, a banner on the home screen and a red dot on Me remind you until you update
 - True 3D Storage Crate: an open box with a visible inside, side face, and ground shadow
@@ -115,6 +118,14 @@ The game plays fully offline and your progress is saved on your phone. Internet 
 - Update popup, home banner, and red reminder dot from v1.4 stay as they are
 - Internet is still used only for the update check; gameplay stays fully offline
 - Progress and settings are kept when you update
+
+### v1.6 (Android) — Cute home page, 10 themes, and coins
+- New cute, chunky home page: big Play button, your level, stars, and coins all on the first screen
+- Coins: finish a level to earn coins, shown on the home page and saved on your phone
+- 10 themes in Settings — Mosaic Teal, Candy Pop, Ocean Blue, Sunset Glow, Forest Green, Royal Purple, Rose Pink, Midnight Dark, Lemon Fresh, and Snow Light; pick any theme and the whole game changes with it
+- Update popup, home banner, and red reminder dot stay as they are
+- Internet is still used only for the update check; gameplay stays fully offline
+- Progress, stars, coins, and settings are kept when you update
 
 ## About
 
