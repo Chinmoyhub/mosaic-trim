@@ -40,7 +40,7 @@ The game plays fully offline and your progress is saved on your phone. Internet 
 - In-game update popup: the game tells you when a newer version is ready, with a Check for Updates option in the Me section; if you tap Later, a banner on the home screen and a red dot on Me remind you until you update
 - True 3D Storage Crate: an open box with a visible inside, side face, and ground shadow
 - Smooth animations and a tile-assembling intro
-- Board, tiles, and Storage Crate fit on one phone screen — no scrolling while you play
+- Layout fits your phone screen, and the page scrolls normally while you play — only trimming locks scrolling so the cut stays steady
 - Runs smoothly on Android 12 and above, including older phones
 - Plays fully offline, no account, progress saved on the device (internet is used only for the update check)
 - Small download size (about 3.1 MB)
@@ -126,6 +126,13 @@ The game plays fully offline and your progress is saved on your phone. Internet 
 - Update popup, home banner, and red reminder dot stay as they are
 - Internet is still used only for the update check; gameplay stays fully offline
 - Progress, stars, coins, and settings are kept when you update
+
+### v1.7 (Android) — Screen fit, scrolling, and bug fixes
+- Fixed the bottom of the game screen being cut off on some phones — board, tiles, buttons, and Storage Crate now fit properly
+- The page scrolls normally while you play; scrolling only locks while you trim, so the cut stays steady
+- Full bug check across gameplay, themes, settings, coins, and the update popup, with fixes applied
+- Internet is still used only for the update check; gameplay stays fully offline
+- Progress, stars, coins, theme, and settings are kept when you update
 
 ## About
 
