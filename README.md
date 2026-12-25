@@ -10,7 +10,7 @@ Every board gives you more tiles than you need. Choose the right ones, rotate th
 
 Download the Android APK from the [latest release](https://github.com/Chinmoyhub/mosaic-trim/releases/latest).
 
-The game works fully offline. Your progress is saved on your phone.
+The game plays fully offline and your progress is saved on your phone. Internet is used only to check for updates: when a newer version is ready, the game shows an update popup, and tapping Update now opens the download in your browser.
 
 ## How to play
 
@@ -34,10 +34,12 @@ The game works fully offline. Your progress is saved on your phone.
 - Stars for solving with fewer hints
 - Background music and sound effects, with separate sound and music toggles
 - Me section with Settings (sound, music, vibration, theme), Help, About, Privacy, and Delete Data
+- In-game update popup: the game tells you when a newer version is ready, with a Check for Updates option in the Me section
+- True 3D Storage Crate: an open box with a visible inside, side face, and ground shadow
 - Smooth animations and a tile-assembling intro
 - Board, tiles, and Storage Crate fit on one phone screen — no scrolling while you play
 - Runs smoothly on Android 12 and above, including older phones
-- Fully offline, no account, progress saved on the device
+- Plays fully offline, no account, progress saved on the device (internet is used only for the update check)
 - Small download size (about 3.1 MB)
 
 ## Version history
@@ -88,10 +90,17 @@ The game works fully offline. Your progress is saved on your phone.
 - Compatible with Android 12 and above
 - Board, tiles, and Storage Crate now fit on one phone screen — no scrolling while playing
 - Trimming no longer scrolls the page, so cutting a tile is easy
-- New Me section: Settings, Help, About Game, Privacy Rights & Preferences, Privacy Policy, and Delete Account & Data
+- New Me section: Settings, Help, About Game, Privacy Rights & Preferences, Privacy Policy, and Delete Data
 - Settings for sound, music, vibration, and theme (dark/light), saved on the device
 - Music now follows both the Sound and Music switches
 - Smaller download: about 3.1 MB, still fully offline, progress is kept when you update
+
+### v1.3 (Android) — True 3D crate, in-game update popup
+- Storage Crate rebuilt as a true 3D open box: visible inside walls, thick golden rim, darker side face with a handle slot, base, feet, and a soft ground shadow; stored tiles peek out from inside
+- In-game update popup: when a newer version is published, the game shows an "Update available" popup on the home screen — tap Update now to download it in your browser, or Later to skip that version
+- Check for Updates added to the Me section and About screen
+- Internet is used only for the update check and opening the update download; gameplay stays fully offline, no account, no personal data sent
+- Progress and settings are kept when you update
 
 ## About
 
