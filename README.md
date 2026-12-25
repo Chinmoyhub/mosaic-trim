@@ -172,6 +172,10 @@ Play as Guest fully offline, with progress saved on your phone, or sign in with 
 - Levels 1 to 5 are now extra easy, so new players can learn calmly
 - In the first 5 levels the game shows a hint by itself when you get stuck or place a tile wrong — no button press needed and no star penalty
 
+### v2.5 (Android) — Opening intro fixed
+- Fixed the opening intro animation and its tap-to-skip timing, so the home screen appears smoothly right after the intro
+- The opening intro now plays longer (30 seconds) and can be skipped anytime with a tap
+
 ## About
 
 Created by **Chinmoy Deka**.
