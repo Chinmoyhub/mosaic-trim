@@ -148,6 +148,11 @@ Play as Guest fully offline, with progress saved on your phone, or sign in with 
 - Signing out returns you to Guest and keeps your progress on the device
 - Internet is used for the update check and, only if you sign in, Google sign-in and cloud save
 
+### v2.0 (Android) — Sign-in counting
+- Google sign-in and cloud save from v1.9, now with anonymous player counting so the developer can see how many players have signed in
+- Only totals are counted — no names or email addresses are shared in the count
+- Guest play stays fully offline, and your progress, stars, coins, theme, and settings are kept when you update
+
 ## About
 
 Created by **Chinmoy Deka**.
