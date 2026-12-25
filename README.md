@@ -32,10 +32,13 @@ The game works fully offline. Your progress is saved on your phone.
 - Stone cells and symbol-matching tiles in later levels
 - Free unlimited hints
 - Stars for solving with fewer hints
-- Background music and sound effects, with a sound toggle
+- Background music and sound effects, with separate sound and music toggles
+- Me section with Settings (sound, music, vibration, theme), Help, About, Privacy, and Delete Data
 - Smooth animations and a tile-assembling intro
+- Board, tiles, and Storage Crate fit on one phone screen — no scrolling while you play
+- Runs smoothly on Android 12 and above, including older phones
 - Fully offline, no account, progress saved on the device
-- Small download size
+- Small download size (about 3.1 MB)
 
 ## Version history
 
@@ -79,6 +82,16 @@ The game works fully offline. Your progress is saved on your phone.
 - Three original background music tracks
 - Original mosaic background art
 - App icon and Play Store bundle ready
+
+### v1.2 (Android) — Smooth on every phone, Me section
+- Lag fixed: lighter animations and effects, smooth dragging, and much smaller background art, so the game runs well on older phones
+- Compatible with Android 12 and above
+- Board, tiles, and Storage Crate now fit on one phone screen — no scrolling while playing
+- Trimming no longer scrolls the page, so cutting a tile is easy
+- New Me section: Settings, Help, About Game, Privacy Rights & Preferences, Privacy Policy, and Delete Account & Data
+- Settings for sound, music, vibration, and theme (dark/light), saved on the device
+- Music now follows both the Sound and Music switches
+- Smaller download: about 3.1 MB, still fully offline, progress is kept when you update
 
 ## About
 
