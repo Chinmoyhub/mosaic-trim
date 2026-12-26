@@ -198,6 +198,13 @@ Play as Guest with progress saved on your phone, or sign in with Google in the M
 - Tile select no longer shows a big banner; the board stays fully visible while you solve
 - Two free hints on every level; extra hints are not available in this version
 
+### v2.14 (Android) — Hint and trim ads
+- Every level gives 2 free hints and 2 trims
+- After the free hints, watch a short rewarded ad for an extra hint
+- After the trims are used, watch a short rewarded ad for one more trim
+- Ads only appear when you tap the ad button; they never appear by themselves
+- Rewarded ads are served by Google AdMob, which may collect device and advertising identifiers to serve and measure ads
+
 ## About
 
 Created by **Chinmoy Deka**.
