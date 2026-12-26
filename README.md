@@ -30,7 +30,7 @@ Play as Guest with progress saved on your phone, or sign in with Google in the M
 - Tile rotation
 - Bin finish: clear the extras to win
 - Stone cells and symbol-matching tiles in later levels
-- Free unlimited hints — in the first 5 levels the game shows a hint by itself when you get stuck, with no star penalty
+- Two free hints on every level — in the first levels the game shows a hint by itself when you get stuck; after the free hints, an extra hint can be earned by watching a short ad when ads are available
 - Stars for solving with fewer hints
 - Background music and sound effects, with separate sound and music toggles
 - Cute chunky home page with level, stars, and coins at a glance
@@ -187,6 +187,11 @@ Play as Guest with progress saved on your phone, or sign in with Google in the M
 - Small bin with a lid replaces the big crate banner, leaving more room for the board and tiles
 - Tile dragging, placement, and rack fixes for smoother play
 - Leaderboard, Guest and Google sign-in, cloud save, themes, and coins all stay
+
+### v2.8 (Android) — More levels and bug fixes
+- Many more levels to keep playing, with bug fixes checked across levels
+- Stone cells now look clearly like stone, and rack tiles stay big and readable
+- Two free hints on every level; after that, an extra hint can be earned by watching a short ad when ads are available
 
 ## About
 
