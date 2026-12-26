@@ -30,7 +30,7 @@ Play as Guest with progress saved on your phone, or sign in with Google in the M
 - Tile rotation
 - Bin finish: clear the extras to win
 - Stone cells and symbol-matching tiles in later levels
-- Two free hints on every level — in the first levels the game shows a hint by itself when you get stuck; after the free hints, an extra hint can be earned by watching a short ad when ads are available
+- Two free hints on every level — in the first levels the game shows a hint by itself when you get stuck; after the free hints, an extra hint can be earned by watching a short rewarded ad
 - Stars for solving with fewer hints
 - Background music and sound effects, with separate sound and music toggles
 - Cute chunky home page with level, stars, and coins at a glance
@@ -191,7 +191,12 @@ Play as Guest with progress saved on your phone, or sign in with Google in the M
 ### v2.8 (Android) — More levels and bug fixes
 - Many more levels to keep playing, with bug fixes checked across levels
 - Stone cells now look clearly like stone, and rack tiles stay big and readable
-- Two free hints on every level; after that, an extra hint can be earned by watching a short ad when ads are available
+- Two free hints on every level; after that, an extra hint can be earned by watching a short rewarded ad
+
+### v2.9 (Android) — Small messages and hint ads
+- Game messages are now small and at the bottom, so they never cover the board
+- Rewarded ads are live: after the 2 free hints, watch a short ad to earn another hint
+- Ads are served by Google AdMob, which may collect device and advertising identifiers to serve and measure ads
 
 ## About
 
