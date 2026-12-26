@@ -30,7 +30,7 @@ Play as Guest with progress saved on your phone, or sign in with Google in the M
 - Tile rotation
 - Bin finish: clear the extras to win
 - Stone cells and symbol-matching tiles in later levels
-- Two free hints on every level — in the first levels the game shows a hint by itself when you get stuck; after the free hints, an extra hint can be earned by watching a short rewarded ad
+- Two free hints on every level — in the first levels the game shows a hint by itself when you get stuck; extra hints are not available in this version, so use the free hints well
 - Stars for solving with fewer hints
 - Background music and sound effects, with separate sound and music toggles
 - Cute chunky home page with level, stars, and coins at a glance
@@ -51,7 +51,7 @@ Play as Guest with progress saved on your phone, or sign in with Google in the M
 
 ### v1 — First build
 - Original glass-mosaic theme with chunky tiles
-- 120 levels in 6 chapters, boards from 4x4 to 8x7
+- Levels in chapters, boards from 4x4 to 8x7
 - Drag-and-drop and tap-to-place controls
 - Trim a tile into two usable pieces
 - Stone cells and symbol-matching tiles
@@ -191,12 +191,12 @@ Play as Guest with progress saved on your phone, or sign in with Google in the M
 ### v2.8 (Android) — More levels and bug fixes
 - Many more levels to keep playing, with bug fixes checked across levels
 - Stone cells now look clearly like stone, and rack tiles stay big and readable
-- Two free hints on every level; after that, an extra hint can be earned by watching a short rewarded ad
+- Two free hints on every level; extra hints are not available in this version
 
-### v2.9 (Android) — Small messages and hint ads
+### v2.12 (Android) — Small messages, smoother play
 - Game messages are now small and at the bottom, so they never cover the board
-- Rewarded ads are live: after the 2 free hints, watch a short ad to earn another hint
-- Ads are served by Google AdMob, which may collect device and advertising identifiers to serve and measure ads
+- Tile select no longer shows a big banner; the board stays fully visible while you solve
+- Two free hints on every level; extra hints are not available in this version
 
 ## About
 
