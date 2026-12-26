@@ -10,7 +10,7 @@ Every board gives you more tiles than you need. Choose the right ones, rotate th
 
 Download the Android APK from the [latest release](https://github.com/Chinmoyhub/mosaic-trim/releases/latest).
 
-Play as Guest fully offline, with progress saved on your phone, or sign in with Google in the Me section to save your progress to your account. Internet is used for the update check and, only if you choose it, Google sign-in and cloud save. When a newer version is ready, the game shows an update popup, and tapping Update now opens the download in your browser.
+Play as Guest with progress saved on your phone, or sign in with Google in the Me section to save your progress to your account. Guest and Google players rank together on one Leaderboard. Internet is used for the update check, the Leaderboard, and Google sign-in and cloud save. When a newer version is ready, the game shows an update popup, and tapping Update now opens the download in your browser.
 
 ## How to play
 
@@ -37,13 +37,14 @@ Play as Guest fully offline, with progress saved on your phone, or sign in with 
 - Coins for finishing levels, saved on your phone
 - 10 themes to choose from in Settings — pick the look you like and the whole game follows it
 - Me section with a profile page (photo, stars, cleared levels, coins, and day streak), Guest and Google sign-in, Settings (sound, music, vibration, theme), Help, About, Privacy, and Delete Data
-- Optional Google sign-in with cloud save: your level, stars, and coins follow your account; Guest play stays fully offline
+- Leaderboard for everyone: Guest and Google players rank together on one board by level and stars — your name, photo (Google players), level and stars are public on the board, your email is never shown
+- Optional Google sign-in with cloud save: your level, stars, and coins follow your account
 - In-game update popup: the game tells you when a newer version is ready, with a Check for Updates option in the Me section; if you tap Later, a banner on the home screen and a red dot on Me remind you until you update
 - True 3D Storage Crate: an open box with a visible inside, side face, and ground shadow
 - Smooth animations and a tile-assembling intro
 - Layout fits your phone screen, and the page scrolls normally while you play — only trimming locks scrolling so the cut stays steady
 - Runs smoothly on Android 12 and above, including older phones
-- Guest play is fully offline with progress saved on the device; Google sign-in is optional
+- Guest progress is saved on the device and your guest name, level and stars appear on the Leaderboard; Google sign-in is optional
 - Small download size (about 4.2 MB)
 
 ## Version history
@@ -175,6 +176,11 @@ Play as Guest fully offline, with progress saved on your phone, or sign in with 
 ### v2.5 (Android) — Opening intro fixed
 - Fixed the opening intro animation and its tap-to-skip timing, so the home screen appears smoothly right after the intro
 - The opening intro now plays longer (30 seconds) and can be skipped anytime with a tap
+
+### v2.6 (Android) — Leaderboard for everyone
+- One Leaderboard for Guest and Google players together, ranked by level and stars, with a trophy button on the home screen and a Leaderboard card in the Me section
+- Guests join the board with their guest name, no account or email needed; signing in with Google moves your entry to your Google name and photo, and signing out switches it back to Guest
+- Leaderboard privacy: other players see your name, your photo if you signed in with Google, your level and your stars — your email is never shown
 
 ## About
 
