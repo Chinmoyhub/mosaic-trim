@@ -1,10 +1,10 @@
 # Mosaic Trim
 
-**Trim tiles. Fill the board. Crate the extras.**
+**Trim tiles. Fill the board. Bin the extras.**
 
 Mosaic Trim is a relaxing cut-and-fit tile puzzle game by **Chinmoy Deka**.
 
-Every board gives you more tiles than you need. Choose the right ones, rotate them to fit, and use your trim to cut a tile that almost fits. When the board is full, put every extra tile into the Storage Crate to finish the level. There is no timer and no pressure — just calm, satisfying puzzles that keep going.
+Every board gives you more tiles than you need. Choose the right ones, rotate them to fit, and use your trim to cut a tile that almost fits. When the board is full, put every extra tile into the bin to finish the level. There is no timer and no pressure — just calm, satisfying puzzles that keep going.
 
 ## Download
 
@@ -18,7 +18,7 @@ Play as Guest with progress saved on your phone, or sign in with Google in the M
 2. Rotate a tile with the Rotate button or a double-tap.
 3. Some tiles only fit after a trim. Tap Trim, choose a tile, and cut along a line.
 4. Made a wrong trim? Tap Undo — the tile joins back together.
-5. When the board is full, tap or drag every extra tile into the Storage Crate.
+5. When the board is full, tap or drag every extra tile into the bin.
 6. Stuck? The Hint button shows the right tile, the right place, and the right trim line.
 
 ## Features
@@ -28,7 +28,7 @@ Play as Guest with progress saved on your phone, or sign in with Google in the M
 - Trim mechanic with animation and sound
 - Undo for placements and trims
 - Tile rotation
-- Storage Crate finish: clear the extras to win
+- Bin finish: clear the extras to win
 - Stone cells and symbol-matching tiles in later levels
 - Free unlimited hints — in the first 5 levels the game shows a hint by itself when you get stuck, with no star penalty
 - Stars for solving with fewer hints
@@ -40,7 +40,7 @@ Play as Guest with progress saved on your phone, or sign in with Google in the M
 - Leaderboard for everyone: Guest and Google players rank together on one board by level and stars — your name, photo (Google players), level and stars are public on the board, your email is never shown
 - Optional Google sign-in with cloud save: your level, stars, and coins follow your account
 - In-game update popup: the game tells you when a newer version is ready, with a Check for Updates option in the Me section; if you tap Later, a banner on the home screen and a red dot on Me remind you until you update
-- True 3D Storage Crate: an open box with a visible inside, side face, and ground shadow
+- Small 3D bin with a lid that opens when you put extra tiles in
 - Smooth animations and a tile-assembling intro
 - Layout fits your phone screen, and the page scrolls normally while you play — only trimming locks scrolling so the cut stays steady
 - Runs smoothly on Android 12 and above, including older phones
@@ -181,6 +181,12 @@ Play as Guest with progress saved on your phone, or sign in with Google in the M
 - One Leaderboard for Guest and Google players together, ranked by level and stars, with a trophy button on the home screen and a Leaderboard card in the Me section
 - Guests join the board with their guest name, no account or email needed; signing in with Google moves your entry to your Google name and photo, and signing out switches it back to Guest
 - Leaderboard privacy: other players see your name, your photo if you signed in with Google, your level and your stars — your email is never shown
+
+### v2.7 (Android) — New gameplay design
+- Bigger board and a cleaner game screen
+- Small bin with a lid replaces the big crate banner, leaving more room for the board and tiles
+- Tile dragging, placement, and rack fixes for smoother play
+- Leaderboard, Guest and Google sign-in, cloud save, themes, and coins all stay
 
 ## About
 
