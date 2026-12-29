@@ -205,6 +205,12 @@ Play as Guest with progress saved on your phone, or sign in with Google in the M
 - Ads only appear when you tap the ad button; they never appear by themselves
 - Rewarded ads are served by Google AdMob, which may collect device and advertising identifiers to serve and measure ads
 
+### v2.15 (Android) — Fresh design and polish
+- Soft new colours with glossy, chunky tiles
+- Cleaner top bar with your level, stars, and coins
+- Bigger board, golden Hint button, and a small cute bin
+- Same relaxing gameplay: trim tiles, fill the board, bin the extras
+
 ## About
 
 Created by **Chinmoy Deka**.
