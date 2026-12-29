@@ -2,7 +2,7 @@
 
 **Trim tiles. Fill the board. Bin the extras.**
 
-Mosaic Trim is a relaxing cut-and-fit tile puzzle game by **Chinmoy Deka**.
+Mosaic Trim is a relaxing cut-and-fit tile puzzle game by **NorthTile Games**.
 
 Every board gives you more tiles than you need. Choose the right ones, rotate them to fit, and use your trim to cut a tile that almost fits. When the board is full, put every extra tile into the bin to finish the level. There is no timer and no pressure — just calm, satisfying puzzles that keep going.
 
@@ -30,7 +30,7 @@ Play as Guest with progress saved on your phone, or sign in with Google in the M
 - Tile rotation
 - Bin finish: clear the extras to win
 - Stone cells and symbol-matching tiles in later levels
-- Two free hints on every level — in the first levels the game shows a hint by itself when you get stuck; extra hints are not available in this version, so use the free hints well
+- Two free hints on every level — in the first levels the game shows a hint by itself when you get stuck; after the two free hints, you can watch a short rewarded ad for an extra hint
 - Stars for solving with fewer hints
 - Background music and sound effects, with separate sound and music toggles
 - Cute chunky home page with level, stars, and coins at a glance
@@ -211,8 +211,11 @@ Play as Guest with progress saved on your phone, or sign in with Google in the M
 - Bigger board, golden Hint button, and a small cute bin
 - Same relaxing gameplay: trim tiles, fill the board, bin the extras
 
+### v2.17 (Android) — High-graphics polish, music and animations
+- High-graphics polish, music and animations
+
 ## About
 
-Created by **Chinmoy Deka**.
+Created by **NorthTile Games**.
 
 This repository contains the game information, a small version.json file used by the in-game update check, and Android releases only. The source code is not published here.
