@@ -220,10 +220,6 @@ Play as Guest with progress saved on your phone, or sign in with Google in the M
 - Two free hints on every level, then a rewarded ad for extra hints
 - Bug fixes and smoother play
 
-### v2.19 (Android) — Clearer title
-- The home screen title now reads clearly as Mosaic Trim
-- Small polish and bug fixes
-
 ## About
 
 Created by **NorthTile Games**.
