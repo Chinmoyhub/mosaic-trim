@@ -214,6 +214,12 @@ Play as Guest with progress saved on your phone, or sign in with Google in the M
 ### v2.17 (Android) — High-graphics polish, music and animations
 - High-graphics polish, music and animations
 
+### v2.18 (Android) — High-graphics polish and bug fixes
+- Glossy high-graphics tiles with shine, smooth settle and win animations
+- Two free trims in the early levels, then one free trim per level — watch a short rewarded ad for one more trim
+- Two free hints on every level, then a rewarded ad for extra hints
+- Bug fixes and smoother play
+
 ## About
 
 Created by **NorthTile Games**.
